@@ -1,5 +1,5 @@
-I have been Apple Mac user now since about 2011 and really enjoy the ability to have a *nix type system that is easily usable!
+I have been an Apple Mac user now since about 2011 and enjoy the ability to have a *nix type system that is readily usable!
 
-## Software I recommend and use!
-
+## Software
+Software that I recommend and use daily.
 * [Hazel](https://www.noodlesoft.com)
