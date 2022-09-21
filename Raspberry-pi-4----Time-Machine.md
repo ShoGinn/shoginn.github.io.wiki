@@ -60,7 +60,7 @@ sudo smbpasswd -a timemachine
 
 ## Create the mount point
 
-We need to create a folder where Linux can mount our device to mount the USB hard drive.
+We need to create a folder where Linux can mount our device to the USB hard drive.
 
 ```
 sudo mkdir /mnt/timemachine
@@ -94,8 +94,14 @@ sudo nano /etc/samba/smb.conf
 
 Add the following to the end:
 
-```
-[backups]    comment = Backups    path = /mnt/timemachine    valid users = timemachine    read only = no    vfs objects = catia fruit streams_xattr    fruit:time machine = yes
+```conf
+[backups]    
+    comment = Backups    
+    path = /mnt/timemachine    
+    valid users = timemachine    
+    read only = no    
+    vfs objects = catia fruit streams_xattr    
+    fruit:time machine = yes
 ```
 
 This will create a network drive called “_backups_” which we’ll use for Time Machine.
@@ -120,7 +126,7 @@ sudo service smbd reload
 
 ## Test connection to your Time Machine
 
-Press “Command + K” on your Mac on your desktop, which will open the “Connect to Server” prompt. Type in the IP Address of your Pi followed by the _/backups_ to connect to our Time Machine volume.
+Press “Command + K” on your Mac's desktop to open the “Connect to Server” prompt. Type in the IP Address of your Pi followed by the _/backups_ to connect to our Time Machine volume.
 
 ```
 smb://192.168.1.150/backups
