@@ -15,3 +15,4 @@ Software that I recommend and use daily.
 ### System Utilities
 
 * [Onyx](https://www.titanium-software.fr/en/onyx.html)
+* [Latest](https://max.codes/latest/)
